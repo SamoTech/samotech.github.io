@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://samotech.github.io/sitemap.xml
+Sitemap: https://samotech.github.io/Radio/sitemap.xml
