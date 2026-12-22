@@ -1,40 +1,15 @@
-# samotech.github.io
+# Ossama Hashim | SamoTech
 
-<p align="center"><img src="https://raw.githubusercontent.com/SamoTech/samotech.github.io/main/docs/assets/banner.svg" alt="samotech.github.io banner" width="900"/></p>
+[Portfolio](https://samotech.github.io/) · [GitHub profile](https://github.com/SamoTech) · [Support the work](https://github.com/sponsors/SamoTech)
 
-Personal portfolio of **Ossama Hashim** — full-stack developer, builder, and open-source maintainer based in Giza, Egypt.
+I’m an IT manager and open-source developer in Cairo, Egypt. The portfolio brings together network administration, developer tools, audio projects, Android apps, books and selected contributions to OrbitOS and Cloudstream.
 
-🌐 **Live:** [samotech.github.io](https://samotech.github.io)
+## How the site works
 
-## About
+GitHub Pages serves `index.html` directly. The highlighted projects and product links are plain HTML. The searchable directory starts with a saved snapshot of public repositories, then refreshes from the public GitHub API. Forks and archived repositories are excluded from the directory. Project selection is editorial and independent of stars.
 
-Hand-crafted portfolio site — no frameworks, no build tools, no dependencies. Just HTML, CSS, and vanilla JS deployed via GitHub Pages.
+## Maintenance
 
-**Covers:**
-- AI agents (LangGraph, Gemini, Groq, OpenAI)
-- Full-stack web apps (Next.js, React, Supabase)
-- Network tools (MikroTik RouterOS, BGP/ASN)
-- DevOps automation (GitHub Actions, Docker, Vercel)
-- Embedded systems (Enigma2 / Vu+ STBs)
+Edit the featured cards, links and category map in `index.html`. Keep all private repositories and credentials out of this site. Preview locally with `python3 -m http.server 8080`. Test search, category buttons, anchor navigation, keyboard focus, mobile layout and the offline fallback before publishing.
 
-## Tech
-
-- **Fonts:** Cabinet Grotesk + Satoshi (Fontshare)
-- **Hosting:** GitHub Pages
-- **SEO:** sitemap.xml, robots.txt, JSON-LD structured data, Open Graph
-- **No build step** — edit and push
-
-## Files
-
-| File | Purpose |
-|---|---|
-| `index.html` | Main portfolio page |
-| `404.html` | Custom error page |
-| `sitemap.xml` | XML sitemap for search engines |
-| `robots.txt` | Crawler rules |
-| `site.webmanifest` | PWA manifest |
-| `humans.txt` | Human-readable credits |
-
-## Contact
-
-[samo.hossam@gmail.com](mailto:samo.hossam@gmail.com) · [github.com/SamoTech](https://github.com/SamoTech)
+[Maintenance priorities](https://github.com/SamoTech/SamoTech/blob/main/SUPPORT.md) · [LinkedIn](https://www.linkedin.com/in/ossamahashim/)
